@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xTheorem Research: Entity Resolution Studio for Snowflake</title>
+<meta name="description" content="xTheorem Research builds data software that shows its work. Entity Resolution Studio turns duplicate customer, vendor and product records into golden records inside your own Snowflake account.">
+<link rel="canonical" href="https://xtheoremresearch.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="xTheorem Research">
+<meta property="og:description" content="Software that shows its work. Golden records inside your own Snowflake account.">
+<meta property="og:url" content="https://xtheoremresearch.com/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://xtheoremresearch.com/#org","name":"xTheorem Research (OPC) Private Limited","alternateName":"xTheorem Research","url":"https://xtheoremresearch.com/","email":"hello@xtheoremresearch.com","address":{"@type":"PostalAddress","addressLocality":"Visakhapatnam","addressRegion":"Andhra Pradesh","addressCountry":"IN"},"foundingDate":"2026"},
+{"@type":"SoftwareApplication","name":"Entity Resolution Studio","applicationCategory":"BusinessApplication","operatingSystem":"Snowflake (Native App)","publisher":{"@id":"https://xtheoremresearch.com/#org"},"description":"Warehouse-native entity resolution: golden records, a crosswalk and a review queue, inside the customer's Snowflake account.","offers":{"@type":"Offer","price":"500","priceCurrency":"USD","description":"Standard plan from $500 a month, up to 1M records"}}
+]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#0F1B33;background:#FFFFFF}
+a{color:#0F766E}a:hover{color:#0F1B33}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+</style>
+<style>*{box-sizing:border-box} html{scroll-behavior:smooth} @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}</style>
+</head>
+<body>
+<div style="width: 100%; box-sizing: border-box">
+
+<header style="background: #0F1B33; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" style="color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 22px; letter-spacing: -0.01em; display: flex; align-items: center; gap: 8px">xTheorem<span style="color: #14B8A6">∎</span><span style="font-weight: 400; font-size: 15px; color: #B8C2D6">Research</span></a>
+<nav style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px">
+<a href="#products" style="color: #DCE2EE; text-decoration: none">Product</a>
+<a href="#how" style="color: #DCE2EE; text-decoration: none">How we work</a>
+<a href="#about" style="color: #DCE2EE; text-decoration: none">About</a>
+<a href="#contact" style="color: #DCE2EE; text-decoration: none">Contact</a>
+</nav>
+</div>
+</header>
+
+<section id="top" style="background: #0F1B33; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px 112px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<p class="mono" style="margin: 0; font-size: 14px; letter-spacing: 0.08em; color: #14B8A6">AI AND DATA SOFTWARE · VISAKHAPATNAM, INDIA</p>
+<h1 style="margin: 0; font-size: clamp(40px, 6vw, 72px); line-height: 1.05; font-weight: 700; letter-spacing: -0.02em; max-width: 900px">Software that shows its work.</h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.55; color: #C9D1E0; max-width: 720px">We build data and AI products where every result can be checked. Our first product turns duplicate customer, vendor and product records into one trusted record each, inside your own Snowflake account.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 8px">
+<a href="#partner" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 8px; background: #14B8A6; color: #0F1B33; font-weight: 600; text-decoration: none">Become a design partner</a>
+<a href="#products" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 8px; border: 1px solid #4A5878; color: #FFFFFF; font-weight: 500; text-decoration: none">See the product</a>
+</div>
+</div>
+<figure style="flex: 1 1 380px; min-width: 0; margin: 0; background: #16264A; border: 1px solid #2E3F66; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<figcaption class="mono" style="font-size: 12px; letter-spacing: 0.08em; color: #9AA6BF">ILLUSTRATIVE EXAMPLE · ONE MATCH, WITH ITS EVIDENCE</figcaption>
+<div class="mono" style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.5">
+<div style="background: #0F1B33; border-radius: 8px; padding: 12px 14px; color: #DCE2EE">CRM · Acme Corp. · 12 Main St, Pune</div>
+<div style="background: #0F1B33; border-radius: 8px; padding: 12px 14px; color: #DCE2EE">ERP · ACME Corporation · 12 Main Street, Pune</div>
+</div>
+<div class="mono" style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; line-height: 1.5; color: #C9D1E0; border-top: 1px solid #2E3F66; padding-top: 14px">
+<div style="display: flex; justify-content: space-between; gap: 12px"><span>name, after normalising</span><span style="color: #14B8A6">strong</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px"><span>street address</span><span style="color: #14B8A6">strong</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px"><span>city</span><span>weak alone</span></div>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; background: #0F1B33; border-radius: 8px; padding: 12px 14px">
+<span style="font-size: 15px; font-weight: 600">Same entity · merged</span>
+<span class="mono" style="font-size: 13px; color: #9AA6BF">golden ID kept stable</span>
+</div>
+</figure>
+</div>
+</section>
+
+<section id="products" style="background: #F5F6F8">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 720px">
+<p class="mono" style="margin: 0; font-size: 13px; letter-spacing: 0.08em; color: #5A6580">PRODUCT</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.15; letter-spacing: -0.01em">One product today, one rule: say only what we can prove.</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+
+<article style="flex: 1 1 520px; min-width: 0; max-width: 820px; background: #FFFFFF; border: 1px solid #DDE1E8; border-radius: 12px; padding: 40px; display: flex; flex-direction: column; gap: 20px">
+<p class="mono" style="margin: 0; font-size: 13px; color: #5A6580">FOR DATA TEAMS ON SNOWFLAKE</p>
+<h3 style="margin: 0; font-size: 30px; letter-spacing: -0.01em">Entity Resolution Studio</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #333C52">Point it at messy customer, vendor or product tables. It writes back one golden record per real-world entity, a crosswalk to every source row, and a short queue of the pairs a person should check.</p>
+<ul style="margin: 0; padding-left: 20px; font-size: 16px; line-height: 1.8; color: #333C52">
+<li>Runs inside your Snowflake account as a Native App; your data stays where it is</li>
+<li>No labelled training data needed</li>
+<li>Every merge comes with the evidence behind it</li>
+</ul>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: auto; padding-top: 8px">
+<span class="mono" style="font-size: 13px; background: #CCFBF1; color: #115E59; padding: 6px 10px; border-radius: 6px">Design-partner pilots open · Q1 2027</span>
+<span style="font-size: 15px; color: #5A6580">From $500 a month</span>
+</div>
+</article>
+
+
+
+</div>
+</div>
+</section>
+
+<section id="how" style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 720px">
+<p class="mono" style="margin: 0; font-size: 13px; letter-spacing: 0.08em; color: #5A6580">HOW WE WORK</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.15; letter-spacing: -0.01em">A theorem is a statement that has been proven.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px; border-top: 2px solid #0F1B33; padding-top: 20px">
+<h3 style="margin: 0; font-size: 20px">Numbers come with their source</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #333C52">Every figure we publish names its dataset, method and date. Public benchmark results for Entity Resolution Studio follow in January 2027.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; border-top: 2px solid #0F1B33; padding-top: 20px">
+<h3 style="margin: 0; font-size: 20px">Your data stays with you</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #333C52">Our software runs inside your own account. We never need a copy of your records to do the work.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; border-top: 2px solid #0F1B33; padding-top: 20px">
+<h3 style="margin: 0; font-size: 20px">Plain limits, plain prices</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #333C52">We say what a product does not do, and publish what it costs. No guaranteed outcomes, no fine print.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="partner" style="background: #0F1B33; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p class="mono" style="margin: 0; font-size: 13px; letter-spacing: 0.08em; color: #14B8A6">DESIGN PARTNERS</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.15; letter-spacing: -0.01em">Three free pilots for Snowflake data teams.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #C9D1E0">If duplicate customers, vendors or products are costing your team time, we will run Entity Resolution Studio on your data, in your account, for two weeks.</p>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; gap: 16px"><span class="mono" style="color: #14B8A6; font-size: 16px">01</span><p style="margin: 0; font-size: 17px; line-height: 1.55">Golden records, a crosswalk and a review queue for one of your tables</p></div>
+<div style="display: flex; gap: 16px"><span class="mono" style="color: #14B8A6; font-size: 16px">02</span><p style="margin: 0; font-size: 17px; line-height: 1.55">A match-quality report you can check pair by pair</p></div>
+<div style="display: flex; gap: 16px"><span class="mono" style="color: #14B8A6; font-size: 16px">03</span><p style="margin: 0; font-size: 17px; line-height: 1.55">A direct line to the founder, and a say in what we build next</p></div>
+<a href="mailto:hello@xtheoremresearch.com?subject=Design%20partner%20pilot" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 8px; background: #14B8A6; color: #0F1B33; font-weight: 600; text-decoration: none; margin-top: 8px">Ask for a pilot</a>
+</div>
+</div>
+</section>
+
+<section id="about" style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p class="mono" style="margin: 0; font-size: 13px; letter-spacing: 0.08em; color: #5A6580">ABOUT</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.15; letter-spacing: -0.01em">A small company with a strict rule.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #333C52">xTheorem Research (OPC) Private Limited is an Indian software company based in Visakhapatnam, Andhra Pradesh. It was founded in 2026.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #333C52">We build few products and build them carefully: tested first, documented, and honest about what they can and cannot do.</p>
+</div>
+<div id="contact" style="flex: 1 1 360px; min-width: 0; background: #F5F6F8; border-radius: 12px; padding: 36px; display: flex; flex-direction: column; gap: 18px">
+<h3 style="margin: 0; font-size: 22px">Contact</h3>
+<div style="display: flex; flex-direction: column; gap: 4px"><span class="mono" style="font-size: 13px; color: #5A6580">EMAIL</span><a href="mailto:hello@xtheoremresearch.com" style="font-size: 17px; color: #0F766E">hello@xtheoremresearch.com</a></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><span class="mono" style="font-size: 13px; color: #5A6580">LOCATION</span><span style="font-size: 16px; line-height: 1.55; color: #333C52">Visakhapatnam, Andhra Pradesh, India</span></div>
+</div>
+</div>
+</section>
+
+<footer style="background: #0F1B33; color: #B8C2D6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px">
+<span>© 2026 xTheorem Research (OPC) Private Limited</span>
+<nav style="display: flex; flex-wrap: wrap; gap: 24px">
+<a href="/privacy.html" style="color: #DCE2EE">Privacy policy</a>
+<a href="mailto:hello@xtheoremresearch.com" style="color: #DCE2EE">hello@xtheoremresearch.com</a>
+</nav>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
